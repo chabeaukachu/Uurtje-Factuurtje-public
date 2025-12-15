@@ -1,0 +1,24 @@
+{
+  "name": "Studio Oranje",
+  "address": {
+    "street": "Damrak 1",
+    "postalCode": "1012LG",
+    "city": "Amsterdam",
+    "country": "NL"
+  },
+  "kvkNumber": "12345678",
+  "vatId": "NL123456789B01",
+  "iban": "NL00BANK0123456789",
+  "email": "info@studiooranje.nl",
+  "phone": "+31 6 12345678",
+  "logoUrl": "https://example.com/logo.png",
+  "accentColor": "#ff6600",
+  "footerNote": "Bedankt voor uw opdracht.",
+  "defaultVatRate": 21,
+  "defaultPaymentTerms": {
+    "days": 14,
+    "notes": "Betaling binnen 14 dagen na factuurdatum."
+  },
+  "defaultCurrency": "EUR",
+  "defaultLanguage": "nl"
+}

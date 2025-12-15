@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+out/
+
+# Env/config
+.env
+.env.local
+.env.production
+.env.development
+FACTUUR_FULL_CONTEXT.txt
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS/Editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Runtime data / databases / PDFs
+data/
+*.db
+*.sqlite
+*.pdf

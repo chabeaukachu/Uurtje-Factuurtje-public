@@ -1,0 +1,23 @@
+{
+  "name": "Acme Installatie BV",
+  "address": {
+    "street": "Industrieweg 10",
+    "postalCode": "5678 BB",
+    "city": "Assen",
+    "country": "NL"
+  },
+  "kvkNumber": "87654321",
+  "vatId": "NL987654321B01",
+  "iban": "NL11BANK0987654321",
+  "email": "info@acmeinstallatie.nl",
+  "phone": "+31 6 87654321",
+  "logoUrl": "https://example.com/logo-acme.png",
+  "accentColor": "#FF9500",
+  "footerNote": "Dank voor uw opdracht.",
+  "defaultPaymentTerms": {
+    "days": 30,
+    "notes": "Betaling binnen 30 dagen."
+  },
+  "defaultCurrency": "EUR",
+  "defaultLanguage": "nl"
+}
